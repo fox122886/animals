@@ -56,8 +56,8 @@ footer{font-size:14px;color:var(--soft)}footer li{margin:4px 0}footer ul{padding
 @media(max-width:800px){.deck{margin:0 -20px;padding-left:20px;padding-right:20px;scroll-padding:0 20px}}
 .stage{position:relative;container-type:inline-size}.deck{cursor:grab;user-select:none;-webkit-user-select:none}.deck.drag{cursor:grabbing;scroll-snap-type:none}
 .nav{position:absolute;top:calc(4px + min(400px,84cqw)*.5);translate:0 -50%;width:56px;height:56px;min-height:0;padding:0;display:grid;place-items:center;background:#fff;color:#26170a;border:0;box-shadow:0 3px 14px #000a;transition:opacity .2s}.nav svg{width:28px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
-#prev{left:-22px}#next{right:-22px}.nav:disabled{opacity:0;pointer-events:none}#pos{margin:0 0 56px;opacity:.8}
-@media(max-width:1280px){.nav{width:48px;height:48px}#prev{left:-12px}#next{right:-12px}}
+.prev{left:-22px}.next{right:-22px}.nav:disabled{opacity:0;pointer-events:none}.pos{margin:0 0 56px;opacity:.8}
+@media(max-width:1280px){.nav{width:48px;height:48px}.prev{left:-12px}.next{right:-12px}}
 .shot{position:relative;display:block;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000}.shot img{width:100%;height:100%;object-fit:cover}.shot span{position:absolute;left:50%;top:50%;translate:-50% -50%;background:#fff;color:#26170a;border-radius:99px;padding:8px 20px;font-weight:700;white-space:nowrap;box-shadow:0 2px 12px #0009}.shot span::before{content:"";display:inline-block;border:7px solid #0000;border-left:12px solid #e0341b;border-right:0;margin-right:10px;vertical-align:-1px}
 .crop{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:6px;background:#000}.pic .crop img{position:absolute;width:149%;max-width:none;left:-24.5%;top:-9.8%;border-radius:0}
 .hero .ghost{background:#0006;border-color:#fff;color:#fff}
@@ -110,16 +110,16 @@ footer{font-size:14px;color:var(--soft)}footer li{margin:4px 0}footer ul{padding
 <p class="num">158<small>對</small></p>
 <p class="lead">這是臺灣南部草鴞繁殖族群的估計值，可能的範圍是 88 至 224 對。草鴞是第一級保育類，屬於瀕臨絕種野生動物，2024 年的臺灣鳥類紅皮書也把牠列為國家瀕危。</p>
 <p class="lead" style="margin-bottom:48px">威脅幾乎都來自人類的生活，因為牠住的地方，就在我們旁邊。</p>
-<div class="stage"><div class="deck" id="deck" tabindex="0" role="group" aria-label="五張危機圖卡，可左右滑動">
+<div class="stage"><div class="deck" tabindex="0" role="group" aria-label="危機圖卡，可左右滑動">
 <article style="background:#f0a24a;color:#2b1406"><img src="img/threat-habitat.jpg" width="900" height="900" draggable="false" alt="挖土機剷掉草地，草鴞難過地站在光禿的地上"><div><h3>家不見了</h3><p>河灘、農地與工業區的開發，讓草生地一塊塊消失。留下來的草地，也可能被大火、洪水或外來植物蓋過。沒有高高的白茅草，草鴞就沒有地方生蛋。</p></div></article>
 <article style="background:#1f4a3d;color:#fff"><img src="img/threat-poison.jpg" width="900" height="900" draggable="false" alt="老鼠虛弱地趴在滅鼠藥旁，草鴞站在牠身後"><div><h3>吃到中毒的老鼠</h3><p>老鼠吃了滅鼠藥，草鴞再吃下老鼠，毒就累積到牠身上。近年死亡的繁殖期成鳥，體內驗出了第二代抗凝血滅鼠藥。全國滅鼠週在 2015 年停辦，但地方和民間仍在用藥。</p></div></article>
 <article style="background:#1b2a5c;color:#fff"><img src="img/threat-net.jpg" width="900" height="900" draggable="false" alt="草鴞的臉和翅膀被鳥網纏住"><div><h3>撞上看不見的網</h3><p>農田架網是為了保護作物，低飛抓老鼠的草鴞卻會被纏住。每年有十幾隻因此受傷或死亡。</p></div></article>
 <article style="background:#a63c1c;color:#fff"><img src="img/threat-dogs.jpg" width="900" height="900" draggable="false" alt="黑色遊蕩犬逼近草叢裡的草鴞雛鳥"><div><h3>遊蕩犬闖進巢區</h3><p>巢就在地上，雛鳥逃不掉。2022 至 2024 年，屏東和臺南多個巢區都記錄到遊蕩犬攻擊。</p></div></article>
 <article style="background:#ffe27a;color:#2a2005"><img src="img/threat-cameras.jpg" width="900" height="900" draggable="false" alt="攝影者架起相機，用強光圍住一隻草鴞"><div><h3>被相機包圍</h3><p>有人用食物引誘、靠近巢位，或在夜裡打強光拍照。2024 年 12 月在臺南沙崙農場，有人為了拍巢，清掉巢前約 10 公尺長、3 公尺寬的草，五隻雛鳥只好緊急送往急救站。</p></div></article>
 </div>
-<button type="button" class="nav" id="prev" aria-label="上一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-<button type="button" class="nav" id="next" aria-label="下一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
-<p id="pos" aria-live="polite">第 1 張，共 5 張</p>
+<button type="button" class="nav prev" aria-label="上一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button type="button" class="nav next" aria-label="下一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<p class="pos" aria-live="polite">第 1 張，共 5 張</p>
 <iframe class="vid" loading="lazy" src="https://www.youtube.com/embed/A8lOgD8lIUQ?rel=0" title="草鴞的日常與危機" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 <h3 style="margin-top:14px">想了解更多：草鴞的日常與危機</h3><p>片長 31 分鐘。影片：公共電視《我們的島》。<a href="https://www.youtube.com/watch?v=A8lOgD8lIUQ">在 YouTube 觀看</a></p>
 <div class="two sub">
@@ -164,7 +164,7 @@ t.onclick=()=>{const n=r.dataset.theme==='dark'?'light':'dark';set(n);try{localS
 document.getElementById('go2').onclick=()=>document.getElementById('crisis').scrollIntoView({behavior:'smooth'});
 document.getElementById('go').onclick=()=>document.getElementById('sound').scrollIntoView({behavior:'smooth'});
 }
-{const d=document.getElementById('deck'),c=[...d.children],p=document.getElementById('prev'),n=document.getElementById('next'),o=document.getElementById('pos');
+document.querySelectorAll('.stage').forEach(g0=>{const d=g0.querySelector('.deck'),c=[...d.children],p=g0.querySelector('.prev'),n=g0.querySelector('.next'),o=g0.nextElementSibling;
 const end=()=>d.scrollLeft+d.clientWidth>=d.scrollWidth-4;
 const at=()=>c.reduce((b,x,i)=>Math.abs(x.offsetLeft-c[0].offsetLeft-d.scrollLeft)<Math.abs(c[b].offsetLeft-c[0].offsetLeft-d.scrollLeft)?i:b,0);
 const upd=()=>{const l=d.scrollLeft+c[0].offsetLeft,f=c.map((x,i)=>x.offsetLeft>=l-30&&x.offsetLeft+x.offsetWidth<=l+d.clientWidth-10?i+1:0).filter(Boolean),a=f[0]||at()+1,z=f[f.length-1]||a,e=end();p.disabled=d.scrollLeft<4;n.disabled=e;o.textContent='第 '+(a===z?a:a+' 至 '+z)+' 張，共 '+c.length+' 張'};
@@ -177,6 +177,6 @@ d.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button===0)s=
 d.addEventListener('pointermove',e=>{if(!s)return;const x=e.clientX-s.x;if(!s.m&&Math.abs(x)<5)return;if(!s.m){s.m=1;d.setPointerCapture(e.pointerId);d.classList.add('drag')}d.scrollLeft=s.l-x});
 const up=e=>{if(!s)return;const g=s;s=null;if(!g.m)return;const x=e.clientX-g.x;const pos=k=>Math.min(c[k].offsetLeft-c[0].offsetLeft,d.scrollWidth-d.clientWidth);let i=at();if(Math.abs(pos(i)-g.l)<4&&Math.abs(x)>50)i=Math.max(0,Math.min(c.length-1,i+(x<0?1:-1)));
 d.scrollTo({left:c[i].offsetLeft-c[0].offsetLeft,behavior:'smooth'});setTimeout(()=>{if(!s)d.classList.remove('drag')},500)};
-d.addEventListener('pointerup',up);d.addEventListener('pointercancel',up);d.addEventListener('dragstart',e=>e.preventDefault())}
+d.addEventListener('pointerup',up);d.addEventListener('pointercancel',up);d.addEventListener('dragstart',e=>e.preventDefault())});
 </script>
 </body></html>

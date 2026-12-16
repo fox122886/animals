@@ -1,6 +1,6 @@
-# 認識臺灣特有種
+# 認識臺灣原生生物
 
-介紹臺灣特有種、特有亞種與原生種生物的網站，網址：https://fox122886.github.io/animals/
+介紹臺灣原生生物的網站，包含特有種與特有亞種，不收錄外來種，網址：https://fox122886.github.io/animals/
 
 - `collared-bush-robin/`：栗背林鴝
 - `grass-owl/`：草鴞

@@ -35,7 +35,7 @@ button{font:inherit;cursor:pointer;border-radius:99px;min-height:46px;padding:6p
 .num{font-size:clamp(84px,17vw,210px);line-height:1;color:#ffb45c;margin:0;max-width:none}.num small{font-size:.28em;color:#fff;margin-left:.2em}
 .belly{background:radial-gradient(ellipse 15px 10px at 30px 34px,var(--spot) 96%,#0000) 0 0/150px 120px,radial-gradient(ellipse 11px 15px at 104px 88px,var(--spot) 96%,#0000) 0 0/150px 120px,var(--fur)}
 .stripe{display:block;width:100%;height:clamp(90px,15vw,210px);background:var(--fur);margin-bottom:-1px}
-.num{font-size:clamp(58px,13vw,170px);white-space:nowrap}.front>img.eyes{object-position:50% 62%}.cap{font-size:15px;opacity:.85}
+.num{font-size:clamp(58px,13vw,170px);white-space:nowrap}.front>img.eyes{object-position:50% 62%}.story .lead{font-size:clamp(19px,2vw,23px);line-height:1.8;max-width:34em;margin:.6em 0 0}.deck h3 small{display:block;font-size:16px;margin-bottom:4px;opacity:.9}.legacy{margin-top:72px}.hero button{margin:0 2px 8px 0}.cap{font-size:15px;opacity:.85}
 .do{background:var(--belly);border-radius:10px;padding:clamp(24px,4vw,48px)}.do ul{margin:0;padding-left:1.2em}.do li{margin:.7em 0}
 .vid{aspect-ratio:16/9;width:100%;border:0;background:#000;display:block;border-radius:6px}
 .sub{margin-top:36px;align-items:start}
@@ -58,8 +58,8 @@ footer{font-size:14px;color:var(--soft)}footer li{margin:4px 0}footer ul{padding
 @media(max-width:800px){.deck{margin:0 -20px;padding-left:20px;padding-right:20px;scroll-padding:0 20px}}
 .stage{position:relative;container-type:inline-size}.deck{cursor:grab;user-select:none;-webkit-user-select:none}.deck.drag{cursor:grabbing;scroll-snap-type:none}
 .nav{position:absolute;top:calc(4px + min(400px,84cqw)*.5);translate:0 -50%;width:56px;height:56px;min-height:0;padding:0;display:grid;place-items:center;background:#fff;color:#26170a;border:0;box-shadow:0 3px 14px #000a;transition:opacity .2s}.nav svg{width:28px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
-#prev{left:-22px}#next{right:-22px}.nav:disabled{opacity:0;pointer-events:none}#pos{margin:0 0 56px;opacity:.8}
-@media(max-width:1280px){.nav{width:48px;height:48px}#prev{left:-12px}#next{right:-12px}}
+.prev{left:-22px}.next{right:-22px}.nav:disabled{opacity:0;pointer-events:none}.pos{margin:0 0 56px;opacity:.8}
+@media(max-width:1280px){.nav{width:48px;height:48px}.prev{left:-12px}.next{right:-12px}}
 .shot{position:relative;display:block;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000}.shot img{width:100%;height:100%;object-fit:cover}.shot span{position:absolute;left:50%;top:50%;translate:-50% -50%;background:#fff;color:#26170a;border-radius:99px;padding:8px 20px;font-weight:700;white-space:nowrap;box-shadow:0 2px 12px #0009}.shot span::before{content:"";display:inline-block;border:7px solid #0000;border-left:12px solid #e0341b;border-right:0;margin-right:10px;vertical-align:-1px}
 .crop{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:6px;background:#000}.pic .crop img{position:absolute;width:149%;max-width:none;left:-24.5%;top:-9.8%;border-radius:0}
 .hero .ghost{background:#0006;border-color:#fff;color:#fff}
@@ -72,7 +72,7 @@ footer{font-size:14px;color:var(--soft)}footer li{margin:4px 0}footer ul{padding
 
 <header class="hero">
 <img src="https://inaturalist-open-data.s3.amazonaws.com/photos/700665528/original.jpg" alt="石虎端坐在林下，正面看著鏡頭">
-<div><h1>石虎</h1><p>臺灣僅存的原生野生貓科動物。<br>和家貓差不多大，住在淺山裡。</p><button type="button" id="go">聽牠的聲音</button> <button type="button" id="go2" class="ghost">看牠的危機</button></div>
+<div><h1>石虎</h1><p>臺灣僅存的原生野生貓科動物。<br>和家貓差不多大，住在淺山裡。</p><button type="button" id="go">聽牠的聲音</button> <button type="button" id="go2" class="ghost">看牠的危機</button> <button type="button" id="go3" class="ghost">豆棗的故事</button></div>
 </header>
 
 <main>
@@ -115,16 +115,16 @@ footer{font-size:14px;color:var(--soft)}footer li{margin:4px 0}footer ul{padding
 <p class="num">468–669<small>隻</small></p>
 <p class="lead">這是全臺灣石虎的估計數量。石虎是第一級保育類，屬於瀕臨絕種野生動物，主要只剩苗栗、臺中和南投的淺山還有穩定族群。</p>
 <p class="lead" style="margin-bottom:48px">研究模擬的結果是：如果路殺、犬隻攻擊和雞舍衝突都沒有改善，100 年後石虎在臺灣消失的機率約有 98%。</p>
-<div class="stage"><div class="deck" id="deck" tabindex="0" role="group" aria-label="五張危機圖卡，可左右滑動">
-<article style="background:#5f6f2c;color:#fff"><img src="img/threat-habitat.jpg" width="900" height="900" draggable="false" alt="石虎望著被道路與房屋隔開的另一座山"><div><h3>家被切成一塊塊</h3><p>石虎大多住在海拔 1,000 公尺以下的淺山，和我們的村子、農田擠在一起。道路和開發把山林切碎，苗栗、臺中、南投的石虎愈來愈難往來。</p></div></article>
+<div class="stage"><div class="deck" tabindex="0" role="group" aria-label="危機圖卡，可左右滑動">
+<article style="background:#5f6f2c;color:#fff"><img src="img/threat-habitat.jpg" width="900" height="900" draggable="false" alt="石虎坐在小山丘上，眼前的山林被馬路隔開"><div><h3>家被切成一塊塊</h3><p>石虎大多住在海拔 1,000 公尺以下的淺山，和我們的村子、農田擠在一起。道路和開發把山林切碎，苗栗、臺中、南投的石虎愈來愈難往來。</p></div></article>
 <article style="background:#16264d;color:#fff"><img src="img/threat-road.jpg" width="900" height="900" draggable="false" alt="夜裡的山路上，石虎被車燈照住"><div><h3>過不了的馬路</h3><p>2011 到 2022 年，記錄到 172 起石虎路殺，六成在苗栗。通報數字還在增加，2025 年一年就有 49 起。</p></div></article>
 <article style="background:#a63c1c;color:#fff"><img src="img/threat-dogs.jpg" width="900" height="900" draggable="false" alt="三隻遊蕩犬的黑影逼近草叢裡的石虎"><div><h3>遊蕩犬的攻擊</h3><p>2019 年到 2026 年 4 月，研究團隊追蹤 55 隻石虎，其中 33 隻死亡。死因最多的就是遊蕩犬：確認和疑似被犬隻攻擊的有 14 隻。</p></div></article>
 <article style="background:#17454a;color:#fff"><img src="img/threat-coop.jpg" width="900" height="900" draggable="false" alt="石虎在夜裡探頭看著雞舍裡的母雞"><div><h3>闖進雞舍之後</h3><p>石虎肚子餓時，會溜進雞舍抓雞。農民有損失，石虎也可能因此被捕捉或殺害。保育行動計畫以每年約 10 隻來估算這樣的死亡。</p></div></article>
-<article style="background:#e0b145;color:#2a1a05"><img src="img/threat-trap.jpg" width="900" height="900" draggable="false" alt="石虎坐在林間小路上，看著前方張開的獸鋏"><div><h3>獸鋏與毒藥</h3><p>救傷的石虎裡，約六成三是被獸鋏夾傷。研究人員也在石虎體內驗出農藥和殺鼠劑，牠可能是吃了毒餌，或吃了中毒的老鼠。</p></div></article>
+<article style="background:#e0b145;color:#2a1a05"><img src="img/threat-trap.jpg" width="900" height="900" draggable="false" alt="石虎走在林間小路上，前腳踩到鐵製的獸鋏"><div><h3>獸鋏與毒藥</h3><p>救傷的石虎裡，約六成三是被獸鋏夾傷。研究人員也在石虎體內驗出農藥和殺鼠劑，牠可能是吃了毒餌，或吃了中毒的老鼠。</p></div></article>
 </div>
-<button type="button" class="nav" id="prev" aria-label="上一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-<button type="button" class="nav" id="next" aria-label="下一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
-<p id="pos" aria-live="polite">第 1 張，共 5 張</p>
+<button type="button" class="nav prev" aria-label="上一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button type="button" class="nav next" aria-label="下一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<p class="pos" aria-live="polite">第 1 張，共 5 張</p>
 
 <iframe class="vid" loading="lazy" src="https://www.youtube.com/embed/QYvPcK1XYtI?rel=0" title="島嶼十二獸系列：石虎" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
 <h3 style="margin-top:14px">想了解更多：島嶼十二獸之石虎</h3><p>片長 10 分鐘。影片：公共電視《我們的島》。<a href="https://www.youtube.com/watch?v=QYvPcK1XYtI">在 YouTube 觀看</a></p>
@@ -140,13 +140,42 @@ footer{font-size:14px;color:var(--soft)}footer li{margin:4px 0}footer ul{padding
 </div>
 </div></section>
 
+<section class="face story" id="douzao"><div class="in">
+<h2>豆棗的故事</h2>
+<p class="lead">豆棗是一隻母石虎。牠在苗栗的路邊被救起，後來在南投的田邊當了媽媽。短短四年多，石虎會遇上的危險，牠幾乎都遇過了。</p>
+<p class="lead" style="margin-bottom:48px">研究團隊追蹤牠三年多，記錄到五次生產。大家叫牠「傳奇石虎」。</p>
+<div class="stage"><div class="deck" tabindex="0" role="group" aria-label="豆棗的故事圖卡，可左右滑動">
+<article style="background:#4f7a3a;color:#fff"><img src="img/douzao-rescue.jpg" width="900" height="900" draggable="false" alt="一雙手小心抱起草地上還沒睜眼的小石虎"><div><h3><small>2021 年 4 月</small>路邊的小石虎</h3><p>苗栗後龍的居民在路邊發現兩隻還沒睜眼的小石虎。另一隻公石虎傷重沒能救回，只留下這隻 246 公克的小母石虎。牠身上有好多跳蚤，所以取名「豆棗」。</p></div></article>
+<article style="background:#0f6b6b;color:#fff"><img src="img/douzao-release.jpg" width="900" height="900" draggable="false" alt="繫著發報器的豆棗衝出運輸箱，奔向山林"><div><h3><small>2022 年 4 月</small>回到山林</h3><p>照養和訓練一年後，豆棗繫上發報器，在南投集集野放。約三週後，牠走到直線距離約 9 公里外的南投市，在友善石虎的農田區住了下來。</p></div></article>
+<article style="background:#e0a53c;color:#2a1a05"><img src="img/douzao-family.jpg" width="900" height="900" draggable="false" alt="豆棗坐在稻田邊，看著兩隻小石虎玩耍"><div><h3><small>2022 年 9 月</small>第一次當媽媽</h3><p>自動相機拍到豆棗帶著兩隻小石虎玩耍。人工照養長大的石虎，也能靠自己在野外養育孩子。</p></div></article>
+<article style="background:#3a2a26;color:#fff"><img src="img/douzao-fire.jpg" width="900" height="900" draggable="false" alt="豆棗獨自望著燒焦的草地"><div><h3><small>2023 年 2 月</small>來不及逃的大火</h3><p>田邊雜草起火，可能是燒草引起的。豆棗叼著孩子想逃，第二胎的兩隻小石虎還是沒能活下來，當時才約一個月大。那天晚上，牠又回到火場。</p></div></article>
+<article style="background:#34506b;color:#fff"><img src="img/douzao-flood.jpg" width="900" height="900" draggable="false" alt="大雨中，豆棗站在水泥護岸上看著急流"><div><h3><small>2023 年 5 月</small>水泥河道裡的急流</h3><p>豆棗在河道裡養育第三胎。河道鋪了水泥，小石虎爬不上來。一場急雨之後，孩子被大水沖走了。</p></div></article>
+<article style="background:#2f6f73;color:#fff"><img src="img/douzao-three.jpg" width="900" height="900" draggable="false" alt="豆棗走在田埂上，後面跟著三隻小石虎"><div><h3><small>2024 年 1 月</small>牠沒有放棄</h3><p>豆棗成功養育第四胎的三隻小石虎。2025 年 2 月，牠又生下第五胎。五胎裡，有三胎育幼成功。</p></div></article>
+<article style="background:#1f2350;color:#fff"><img src="img/douzao-xray.jpg" width="900" height="900" draggable="false" alt="獸醫看著 X 光片，石虎的身體裡有兩個亮點"><div><h3><small>2025 年 4 月</small>X 光裡的兩個亮點</h3><p>更換發報器時，獸醫在 X 光片上看見兩處金屬，當時不確定是什麼。後來才知道是鉛彈：豆棗曾經被人射擊，卻帶著傷活了下來。</p></div></article>
+<article style="background:#3c2c5e;color:#fff"><img src="img/douzao-farewell.jpg" width="900" height="900" draggable="false" alt="月光下，發報器靜靜放在石頭上，星星連成石虎的樣子"><div><h3><small>2025 年 6 月 28 日</small>豆棗離開了</h3><p>研究人員在南投市的雜木林裡找到豆棗。牠身上有許多傷口，附近的樹上留著爪痕和斷枝，確認是被犬隻攻擊而死。牠只活了四年多。</p></div></article>
+</div>
+<button type="button" class="nav prev" aria-label="上一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button type="button" class="nav next" aria-label="下一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<p class="pos" aria-live="polite">第 1 張，共 8 張</p>
+
+<div class="two sub" style="margin-top:0">
+<div><iframe class="vid" loading="lazy" src="https://www.youtube.com/embed/BbIA5IVe-i0?rel=0" title="石虎豆棗與她的兩個寶貝" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3 style="margin-top:14px">看看真正的豆棗</h3><p>2022 年，自動相機拍到豆棗和第一胎的兩個寶貝。片長 5 分鐘。影片：石虎保育大使 阿虎加油。<a href="https://www.youtube.com/watch?v=BbIA5IVe-i0">在 YouTube 觀看</a></p></div>
+<div><iframe class="vid" loading="lazy" src="https://www.youtube.com/embed/jp_xJpfL76c?rel=0" title="阿虎加油：五隻石虎的傳奇故事" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3 style="margin-top:14px">五隻石虎的傳奇故事</h3><p>完整紀錄片，豆棗是其中一隻主角。片長 50 分鐘。影片：SET Wildlife。<a href="https://www.youtube.com/watch?v=jp_xJpfL76c">在 YouTube 觀看</a></p></div></div>
+<div class="two legacy"><h2>牠教會我們的事</h2>
+<div><p>因為豆棗，研究人員才看見以前沒注意到的危險：在田邊燒草，會燒到躲在草叢裡的小石虎；溪流鋪上水泥，小石虎就爬不出來。</p>
+<p>豆棗也讓大家確認，友善農地對石虎很重要，石虎也能幫農田控制老鼠。</p></div></div>
+</div></section>
+
 <section class="belly"><div class="in"><div class="do two">
 <div><h2>好消息，有人在幫牠</h2>
 <p>2025 年 10 月，有人在苗栗三義發現受傷的公石虎，主動送醫。牠康復野放後，又被社區巡守隊的自動相機拍到，健康地走在山林裡。</p>
 <p>採友善耕作的農民、組隊巡守的社區，都能領到獎勵金。苗栗從 2019 年至今，已發出超過 3,782 萬元。</p></div>
 <div><h2>我們可以做的事</h2>
 <ul><li>夜裡開車經過淺山，放慢速度。</li>
-<li>不棄養狗，也不放任狗在野外活動。</li>
+<li>不棄養、不放養狗和貓，也不在野外餵食遊蕩犬貓。</li>
+<li>不用火燒田邊的雜草，割草前先看看草叢裡有沒有動物。</li>
 <li>把雞舍的縫隙補好；石虎闖進來時先通報，不要自行處理。</li>
 <li>選購友善石虎的農產品。</li>
 <li>看見受傷或死亡的石虎，記下地點，打 1999 通報當地縣市政府。</li></ul></div>
@@ -160,8 +189,8 @@ footer{font-size:14px;color:var(--soft)}footer li{margin:4px 0}footer ul{padding
 <li>打盹與危機段落：Frank Model，<a href="https://www.inaturalist.org/observations/44193852">iNaturalist</a>、<a href="https://www.inaturalist.org/observations/44193855">iNaturalist</a>，<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant">CC BY-NC 4.0</a></li>
 <li>自動相機：Weiting Liu，<a href="https://www.inaturalist.org/observations/100243912">iNaturalist</a>，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hant">CC BY 4.0</a></li>
 <li>小石虎：ourskyuamlea，<a href="https://commons.wikimedia.org/wiki/File:Prionailurus_bengalensis_in_Taiwan_03.jpg">維基共享資源</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hant">CC0</a></li></ul>
-<p>危機圖卡的插圖由 AI（FLUX.2 klein）生成，為示意畫面。</p>
-<p>族群、形態、繁殖與威脅資料主要依據<a href="https://www.twlcat.org/wp-content/uploads/2025/07/2023%E5%B9%B4%E7%9F%B3%E8%99%8E%E4%BF%9D%E8%82%B2%E8%A1%8C%E5%8B%95%E8%A8%88%E7%95%AB.pdf">2023 年石虎保育行動計畫</a>。其他參考：<a href="https://udn.com/news/story/7470/9552200">聯合報：追蹤 55 隻石虎</a>、<a href="https://www.twlcat.org/2026/02/5649/">台灣石虎保育協會：遊蕩犬貓威脅</a>、<a href="https://news.ltn.com.tw/news/life/breakingnews/5670837">自由時報：苗栗生態給付</a>、<a href="https://www.moa.gov.tw/ws.php?id=2508352">農業部：石虎小檔案</a>、<a href="https://www.forest.gov.tw/file/203360">林業及自然保育署：石虎保育基因體研究</a>。</p></div></footer>
+<p>危機圖卡和豆棗故事的插圖由 AI（FLUX.2 klein）生成，為示意畫面。</p>
+<p>族群、形態、繁殖與威脅資料主要依據<a href="https://www.twlcat.org/wp-content/uploads/2025/07/2023%E5%B9%B4%E7%9F%B3%E8%99%8E%E4%BF%9D%E8%82%B2%E8%A1%8C%E5%8B%95%E8%A8%88%E7%95%AB.pdf">2023 年石虎保育行動計畫</a>。豆棗的故事依據：<a href="https://www.agriharvest.tw/archives/90012/">農傳媒</a>、<a href="https://www.cna.com.tw/news/ahel/202506300119.aspx">中央社</a>、<a href="https://udn.com/news/story/7470/8841811">聯合報</a>、<a href="https://wuo-wuo.com/report/instantnews/2252-douzao">窩窩</a>、<a href="https://www.mirrormedia.mg/story/20230304edi004/">鏡週刊</a>、<a href="https://www.thenewslens.com/article/255167">關鍵評論網</a>。其他參考：<a href="https://udn.com/news/story/7470/9552200">聯合報：追蹤 55 隻石虎</a>、<a href="https://www.twlcat.org/2026/02/5649/">台灣石虎保育協會：遊蕩犬貓威脅</a>、<a href="https://news.ltn.com.tw/news/life/breakingnews/5670837">自由時報：苗栗生態給付</a>、<a href="https://www.moa.gov.tw/ws.php?id=2508352">農業部：石虎小檔案</a>、<a href="https://www.forest.gov.tw/file/203360">林業及自然保育署：石虎保育基因體研究</a>。</p></div></footer>
 
 <script>
 {const r=document.documentElement,t=document.getElementById('theme');
@@ -172,7 +201,8 @@ t.onclick=()=>{const n=r.dataset.theme==='dark'?'light':'dark';set(n);try{localS
 document.getElementById('go2').onclick=()=>document.getElementById('crisis').scrollIntoView({behavior:'smooth'});
 document.getElementById('go').onclick=()=>document.getElementById('sound').scrollIntoView({behavior:'smooth'});
 }
-{const d=document.getElementById('deck'),c=[...d.children],p=document.getElementById('prev'),n=document.getElementById('next'),o=document.getElementById('pos');
+document.getElementById('go3').onclick=()=>document.getElementById('douzao').scrollIntoView({behavior:'smooth'});
+document.querySelectorAll('.stage').forEach(g0=>{const d=g0.querySelector('.deck'),c=[...d.children],p=g0.querySelector('.prev'),n=g0.querySelector('.next'),o=g0.nextElementSibling;
 const end=()=>d.scrollLeft+d.clientWidth>=d.scrollWidth-4;
 const at=()=>c.reduce((b,x,i)=>Math.abs(x.offsetLeft-c[0].offsetLeft-d.scrollLeft)<Math.abs(c[b].offsetLeft-c[0].offsetLeft-d.scrollLeft)?i:b,0);
 const upd=()=>{const l=d.scrollLeft+c[0].offsetLeft,f=c.map((x,i)=>x.offsetLeft>=l-30&&x.offsetLeft+x.offsetWidth<=l+d.clientWidth-10?i+1:0).filter(Boolean),a=f[0]||at()+1,z=f[f.length-1]||a,e=end();p.disabled=d.scrollLeft<4;n.disabled=e;o.textContent='第 '+(a===z?a:a+' 至 '+z)+' 張，共 '+c.length+' 張'};
@@ -185,6 +215,6 @@ d.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button===0)s=
 d.addEventListener('pointermove',e=>{if(!s)return;const x=e.clientX-s.x;if(!s.m&&Math.abs(x)<5)return;if(!s.m){s.m=1;d.setPointerCapture(e.pointerId);d.classList.add('drag')}d.scrollLeft=s.l-x});
 const up=e=>{if(!s)return;const g=s;s=null;if(!g.m)return;const x=e.clientX-g.x;const pos=k=>Math.min(c[k].offsetLeft-c[0].offsetLeft,d.scrollWidth-d.clientWidth);let i=at();if(Math.abs(pos(i)-g.l)<4&&Math.abs(x)>50)i=Math.max(0,Math.min(c.length-1,i+(x<0?1:-1)));
 d.scrollTo({left:c[i].offsetLeft-c[0].offsetLeft,behavior:'smooth'});setTimeout(()=>{if(!s)d.classList.remove('drag')},500)};
-d.addEventListener('pointerup',up);d.addEventListener('pointercancel',up);d.addEventListener('dragstart',e=>e.preventDefault())}
+d.addEventListener('pointerup',up);d.addEventListener('pointercancel',up);d.addEventListener('dragstart',e=>e.preventDefault())});
 </script>
 </body></html>
