@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>草鴞</title>
+<meta name="description" content="臺灣唯一住在草叢裡的貓頭鷹：照片、叫聲，以及牠正面臨的危機。">
+<base target="_blank">
+<link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--crown:#33200f;--face:#f8ece4;--gold:#e3a94f;--belly:#fbf6ec;--spot:#6b4526;--ink:#26170a;--soft:#5b4022;--pin:#ffb45c;color-scheme:light}
+[data-theme=dark]{--crown:#1a1008;--face:#4a3a33;--gold:#5a3d12;--belly:#2b241b;--spot:#8d6a45;--ink:#fbf0df;--soft:#dcc4a0;--pin:#ffb45c;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--gold);color:var(--ink);font:17px/1.8 "Chiron GoRound TC","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+h1,h2,h3{font-weight:400;line-height:1.25;margin:0}
+h2{font-size:clamp(30px,5vw,48px);margin-bottom:.5em}h3{font-size:23px}
+p{margin:.5em 0;max-width:36em}a{color:inherit}img{display:block;width:100%}
+.in{max-width:1180px;margin:auto;padding:80px 24px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+button{font:inherit;cursor:pointer;border-radius:99px;min-height:46px;padding:6px 22px;border:2px solid currentColor;background:none;color:inherit}
+:focus-visible{outline:3px solid #ff9a3c;outline-offset:3px}
+#theme{position:fixed;top:16px;right:16px;z-index:9;background:#fff;color:#1b1d1a;border:0;box-shadow:0 1px 6px #0006}
+#home{position:fixed;top:16px;left:16px;z-index:9;background:#fff;color:#1b1d1a;border-radius:99px;min-height:46px;padding:8px 22px;text-decoration:none;box-shadow:0 1px 6px #0006}
+.hero{position:relative;container-type:size;height:100vh;min-height:560px;background:#080b05;color:#fff;overflow:hidden}
+.hero img{--w:max(105cqw,140cqh);position:absolute;width:var(--w);max-width:none;aspect-ratio:3/2;left:calc(33cqw - .5*var(--w));top:calc(9cqh - .15*var(--w));-webkit-mask:linear-gradient(90deg,#000 72%,#0000 98%),linear-gradient(#000 78%,#0000 98%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#000 72%,#0000 98%),linear-gradient(#000 78%,#0000 98%);mask-composite:intersect}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 75% 85% at 100% 100%,#000e 0,#000b 45%,#0000 100%)}
+.hero div{position:absolute;z-index:1;right:clamp(24px,5vw,80px);bottom:clamp(36px,9vh,80px)}
+.hero h1{font-size:clamp(50px,8vw,128px);line-height:1.05;white-space:nowrap}
+.hero p{font-size:clamp(17px,2vw,22px);max-width:none;white-space:nowrap}
+.hero button{background:#f0552b;border-color:#f0552b;color:#190600;font-weight:700;margin-top:10px}
+.crown{background:var(--crown);color:#fff}.face{background:var(--face)}
+.disc{display:block;width:100%;height:clamp(80px,15vw,220px);background:var(--crown);margin-bottom:-1px}
+.fade{height:clamp(120px,22vh,220px);background:linear-gradient(var(--face),var(--gold))}
+.crisis{background:#120b06;color:#fff}.crisis .lead{font-size:clamp(19px,2.2vw,24px);line-height:1.7}
+.num{font-size:clamp(84px,17vw,210px);line-height:1;color:#ffb45c;margin:0;max-width:none}.num small{font-size:.28em;color:#fff;margin-left:.2em}
+.threat{border-top:1px solid #ffffff3d;padding:26px 0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:8px 48px}.threat:last-of-type{border-bottom:1px solid #ffffff3d;margin-bottom:56px}
+.threat h3{font-size:clamp(22px,2.6vw,30px)}.threat p{margin:0}
+.belly{background:radial-gradient(circle at 20px 24px,var(--spot) 3px,#0000 4px) 0 0/112px 96px,radial-gradient(circle at 76px 72px,var(--spot) 2.5px,#0000 3.5px) 0 0/112px 96px,var(--belly)}
+.do{background:var(--belly);border-radius:10px;padding:clamp(24px,4vw,48px)}.do ul{margin:0;padding-left:1.2em}.do li{margin:.7em 0}
+.vid{aspect-ratio:16/9;width:100%;border:0;background:#000;display:block;border-radius:6px}
+.sub{margin-top:36px;align-items:start}
+.pic{position:relative}.pic img{border-radius:6px}
+.pic b{position:absolute;width:32px;height:32px;margin:-16px;border-radius:50%;background:#fff;color:#1b1d1a;display:grid;place-items:center;font-size:16px;box-shadow:0 0 0 3px #f0552b}
+ol{padding:0;margin:0;list-style:none;counter-reset:n}
+ol li{counter-increment:n;padding:12px 0 12px 48px;position:relative}
+ol li::before{content:counter(n);position:absolute;left:0;top:13px;width:32px;height:32px;border-radius:50%;background:#8a4b12;color:#fff;display:grid;place-items:center;font-weight:700}
+ol strong{display:block;font-size:19px}
+.plate{background:#fff;padding:16px;border-radius:6px;max-width:440px}
+.front{position:relative}.front>img{height:min(92vh,62vw);min-height:420px;object-fit:cover;object-position:50% 35%}
+dl{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin:30px 0 0}
+dt{color:var(--soft);font-size:15px}dd{margin:0;font-size:28px;line-height:1.3}dd+dd{font-size:15px;line-height:1.6;margin-top:6px}
+footer{font-size:14px;color:var(--soft)}footer li{margin:4px 0}footer ul{padding-left:1.2em}footer .in{padding-top:20px}
+@media(max-width:800px){.two{grid-template-columns:1fr;gap:28px}dl{grid-template-columns:1fr 1fr}.in{padding:56px 20px}.threat{grid-template-columns:1fr}.hero::after{background:linear-gradient(#0000 45%,#000d 85%)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.hero .ghost{background:#0006;border-color:#fff;color:#fff}
+</style>
+</head>
+<body>
+<a id="home" href="../" target="_self">所有動物</a>
+<button id="theme" type="button">深色</button>
+
+<header class="hero">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Tyto_longimembris_pithecops_205957225.jpg/1920px-Tyto_longimembris_pithecops_205957225.jpg" alt="草鴞站在木樁上，正面露出蘋果形的白色臉盤">
+<div><h1>草鴞</h1><p>臺灣唯一住在草叢裡的貓頭鷹。<br>身長約 34 至 42 公分，也叫猴面鷹。</p><button type="button" id="go">聽牠的聲音</button> <button type="button" id="go2" class="ghost">看牠的危機</button></div>
+</header>
+
+<main>
+<section class="crown" id="sound"><div class="in">
+<h2>夜裡的嘶叫聲</h2>
+<p>草鴞不會「呼、呼」地叫。牠的聲音是一聲拉長、沙啞的尖嘶，入夜後從草叢上空傳來。</p>
+<div class="two sub">
+<div><iframe class="vid" src="https://www.youtube.com/embed/t5hApqxZ0cY?rel=0" title="草鴞鳴叫" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3 style="margin-top:14px">草鴞的叫聲</h3><p>影片：張祐誠。<a href="https://www.youtube.com/watch?v=t5hApqxZ0cY">在 YouTube 觀看</a></p></div>
+<div><iframe class="vid" loading="lazy" src="https://www.youtube.com/embed/ZI_1wMP9_vg?rel=0" title="東方草鴞" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3 style="margin-top:14px">三分鐘看草鴞爸爸養家</h3><p>影片：小公視。<a href="https://www.youtube.com/watch?v=ZI_1wMP9_vg">在 YouTube 觀看</a></p></div>
+</div></div></section>
+<svg class="disc" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><path fill="#a8682c" d="M0 20V16C6 4 16 1 27 1C39 1 47 5 50 12C53 5 61 1 73 1C84 1 94 4 100 16V20Z"/><path fill="var(--face)" d="M0 20V19C7 6 17 3 27 3C39 3 47 7 50 15C53 7 61 3 73 3C83 3 93 6 100 19V20Z"/></svg>
+
+<section class="face"><div class="in two">
+<div class="pic"><img loading="lazy" style="aspect-ratio:4/5;object-fit:cover;object-position:50% 0" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/EASTERN-GRASS-OWL.jpg/1920px-EASTERN-GRASS-OWL.jpg" alt="草鴞半側面，可見白色臉盤、淡黃褐色胸口和白色腹部">
+<b style="left:50%;top:22%">1</b><b style="left:37%;top:55%">2</b><b style="left:31%;top:76%">3</b><b style="left:68%;top:66%">4</b></div>
+<div><h2>切開的蘋果臉</h2>
+<ol><li><strong>心形的白臉</strong>臉盤扁平，像切開的蘋果，外圈鑲著一道深色細邊。</li>
+<li><strong>淡黃褐色的胸口</strong>從喉嚨到胸前，暈著一層奶茶色。</li>
+<li><strong>白肚子上的小斑點</strong>下腹雪白，散布黑褐色的圓點。</li>
+<li><strong>暗褐色的背</strong>布滿細小白斑，躲進草叢就看不見。</li></ol>
+<p>雌鳥比雄鳥大，體重約 500 至 550 公克，雄鳥約 380 至 450 公克。</p></div>
+</div></section>
+<div class="fade"></div>
+
+<section style="background:var(--gold)"><div class="in two">
+<div><h2>把家藏在白茅草裡</h2>
+<p>臺灣的貓頭鷹大多住在森林裡，草鴞卻直接在地上築巢。牠最愛長得比一公尺還高的白茅草，巢就壓在草叢底部。</p>
+<p>白天躲在草裡睡覺，天黑才飛出來，到草地和農田上空找食物。牠主要吃老鼠，是農夫的好幫手。</p>
+<dl style="grid-template-columns:1fr 1fr"><div><dt>一窩蛋</dt><dd>3 至 6 顆</dd><dd>偶爾有 7 顆</dd></div><div><dt>孵蛋</dt><dd>32 至 34 天</dd><dd>雄鳥負責帶食物回巢</dd></div><div><dt>離巢</dt><dd>約 42 天大</dd><dd>離巢後還會在附近待一到兩個月</dd></div><div><dt>一天最遠</dt><dd>90.2 公里</dd><dd>衛星追蹤到的單日移動紀錄</dd></div></dl></div>
+<div class="plate"><img loading="lazy" src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Tyto_longimembris_from_Gould%2C_Birds_of_Asia.jpg" alt="十九世紀手繪圖，草鴞親鳥與毛茸茸的雛鳥"><p style="color:#5b4022;font-size:14px;margin:10px 0 0">十九世紀的手繪圖，左下是毛茸茸的雛鳥。</p></div>
+</div></section>
+
+<section class="crisis front" id="crisis">
+<img loading="lazy" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Tyto_longimembris_pithecops_218789572.jpg/1920px-Tyto_longimembris_pithecops_218789572.jpg" alt="草鴞夜裡停在草叢中">
+<div class="in"><h2>牠正面臨的危機</h2>
+<p class="num">158<small>對</small></p>
+<p class="lead">這是臺灣南部草鴞繁殖族群的估計值，可能的範圍是 88 至 224 對。草鴞是第一級保育類，屬於瀕臨絕種野生動物，2024 年的臺灣鳥類紅皮書也把牠列為國家瀕危。</p>
+<p class="lead" style="margin-bottom:48px">威脅幾乎都來自人類的生活，因為牠住的地方，就在我們旁邊。</p>
+<div class="threat"><h3>家不見了</h3><p>河灘、農地與工業區的開發，讓草生地一塊塊消失。留下來的草地，也可能被大火、洪水或外來植物蓋過。沒有高高的白茅草，草鴞就沒有地方生蛋。</p></div>
+<div class="threat"><h3>吃到中毒的老鼠</h3><p>老鼠吃了滅鼠藥，草鴞再吃下老鼠，毒就累積到牠身上。近年死亡的繁殖期成鳥，體內驗出了第二代抗凝血滅鼠藥。全國滅鼠週在 2015 年停辦，但地方和民間仍在用藥。</p></div>
+<div class="threat"><h3>撞上看不見的網</h3><p>農田架網是為了保護作物，低飛抓老鼠的草鴞卻會被纏住。每年有十幾隻因此受傷或死亡。</p></div>
+<div class="threat"><h3>遊蕩犬闖進巢區</h3><p>巢就在地上，雛鳥逃不掉。2022 至 2024 年，屏東和臺南多個巢區都記錄到遊蕩犬攻擊。</p></div>
+<div class="threat"><h3>被相機包圍</h3><p>有人用食物引誘、靠近巢位，或在夜裡打強光拍照。2024 年 12 月在臺南沙崙農場，有人為了拍巢，清掉巢前約 10 公尺長、3 公尺寬的草，五隻雛鳥只好緊急送往急救站。</p></div>
+<iframe class="vid" loading="lazy" src="https://www.youtube.com/embed/A8lOgD8lIUQ?rel=0" title="草鴞的日常與危機" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3 style="margin-top:14px">想了解更多：草鴞的日常與危機</h3><p>片長 31 分鐘。影片：公共電視《我們的島》。<a href="https://www.youtube.com/watch?v=A8lOgD8lIUQ">在 YouTube 觀看</a></p>
+</div></section>
+
+<section class="belly"><div class="in"><div class="do two">
+<div><h2>好消息，牠回來了</h2>
+<p>中部曾經幾十年沒有草鴞的消息。2024 年起，濁水溪流域重新記錄到牠；2026 年，臺中大肚山也拍到牠的身影，當地正在種回白茅草。</p>
+<p>只要把草地留下來，草鴞就有機會回家。</p></div>
+<div><h2>我們可以做的事</h2>
+<ul><li>發現巢位不公開、不靠近，也不圍拍。</li>
+<li>少用滅鼠藥，把食物和飼料收好，老鼠自然變少。</li>
+<li>看見草鴞受困或受傷，打 1999 通報當地縣市政府。</li>
+<li>選購有「友善草鴞」標章的農產品。</li>
+<li>不棄養狗，也不放任狗在野外活動。</li></ul></div>
+</div></div></section>
+</main>
+
+<footer style="background:var(--belly)"><div class="in"><h3>照片與資料來源</h3>
+<p>照片皆來自<a href="https://commons.wikimedia.org/wiki/Category:Tyto_longimembris">維基共享資源</a>，依版面裁切顯示：</p>
+<ul><li>首頁木樁與危機段落：王朝威，臺灣特有亞種，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hant">CC BY 4.0</a></li>
+<li>外型標示：Rajkimar99，攝於印度的同種個體，<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.zh-hant">CC BY-SA 4.0</a></li>
+<li>手繪圖：John Gould 與 H. C. Richter，公眾領域</li></ul>
+<p>族群、繁殖與威脅資料主要依據<a href="https://www.forest.gov.tw/file/203159">草鴞保育行動計畫（第二版）</a>，農業部林業及自然保育署與生物多樣性研究所，2025 年。其他參考：<a href="https://news.pts.org.tw/article/752845">公視：沙崙農場圍拍事件與鳥網</a>、<a href="https://news.pts.org.tw/article/753895">公視：棲地消失</a>、<a href="https://news.pts.org.tw/article/734145">公視：現蹤濁水溪</a>、<a href="https://news.pts.org.tw/article/753956">公視：友善草鴞標章</a>、<a href="https://udn.com/news/story/7325/9659907">聯合報：臺中現蹤</a>、<a href="https://zh.wikipedia.org/wiki/草鴞">中文維基百科</a>。</p></div></footer>
+
+<script>
+{const r=document.documentElement,t=document.getElementById('theme');
+const set=m=>{r.dataset.theme=m;t.textContent=m==='dark'?'淺色':'深色';t.setAttribute('aria-label','切換為'+t.textContent+'主題')};
+let m;try{m=localStorage.getItem('theme')}catch(e){}
+set(m||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
+t.onclick=()=>{const n=r.dataset.theme==='dark'?'light':'dark';set(n);try{localStorage.setItem('theme',n)}catch(e){}};
+document.getElementById('go2').onclick=()=>document.getElementById('crisis').scrollIntoView({behavior:'smooth'});
+document.getElementById('go').onclick=()=>document.getElementById('sound').scrollIntoView({behavior:'smooth'});
+}
+</script>
+</body></html>
