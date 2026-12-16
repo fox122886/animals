@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>石虎</title>
+<meta name="description" content="臺灣僅存的原生野生貓科動物：照片、叫聲，以及牠正面臨的危機。">
+<base target="_blank">
+<link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--crown:#2c1d10;--face:#f6ead6;--gold:#dba45c;--belly:#fffaf0;--spot:#4a2e18;--ink:#24170b;--soft:#5b4022;--pin:#ffc46b;--fur:#c98d48;color-scheme:light}
+[data-theme=dark]{--crown:#160e07;--face:#3a2c1c;--gold:#54371a;--belly:#2a2118;--spot:#8a6238;--ink:#fbf0df;--soft:#dcc4a0;--pin:#ffc46b;--fur:#6d4a24;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--gold);color:var(--ink);font:17px/1.8 "Chiron GoRound TC","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+h1,h2,h3{font-weight:400;line-height:1.25;margin:0}
+h2{font-size:clamp(30px,5vw,48px);margin-bottom:.5em}h3{font-size:23px}
+p{margin:.5em 0;max-width:36em}a{color:inherit}img{display:block;width:100%}
+.in{max-width:1180px;margin:auto;padding:80px 24px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+button{font:inherit;cursor:pointer;border-radius:99px;min-height:46px;padding:6px 22px;border:2px solid currentColor;background:none;color:inherit}
+:focus-visible{outline:3px solid #ff9a3c;outline-offset:3px}
+#theme{position:fixed;top:16px;right:16px;z-index:9;background:#fff;color:#1b1d1a;border:0;box-shadow:0 1px 6px #0006}
+#home{position:fixed;top:16px;left:16px;z-index:9;background:#fff;color:#1b1d1a;border-radius:99px;min-height:46px;padding:8px 22px;text-decoration:none;box-shadow:0 1px 6px #0006}
+.hero{position:relative;container-type:size;height:100vh;min-height:560px;background:#080b05;color:#fff;overflow:hidden}
+.hero img{--w:max(108cqw,150cqh);position:absolute;width:var(--w);max-width:none;aspect-ratio:16/9;left:calc(34cqw - .47*var(--w));top:0;-webkit-mask:linear-gradient(90deg,#000 66%,#0000 97%),linear-gradient(#000 70%,#0000 99%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,#000 66%,#0000 97%),linear-gradient(#000 70%,#0000 99%);mask-composite:intersect}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 75% 85% at 100% 100%,#000e 0,#000b 45%,#0000 100%)}
+.hero div{position:absolute;z-index:1;right:clamp(24px,5vw,80px);bottom:clamp(36px,9vh,80px)}
+.hero h1{font-size:clamp(50px,8vw,128px);line-height:1.05;white-space:nowrap}
+.hero p{font-size:clamp(17px,2vw,22px);max-width:none;white-space:nowrap}
+.hero button{background:#f0552b;border-color:#f0552b;color:#190600;font-weight:700;margin-top:10px}
+.crown{background:var(--crown);color:#fff}.face{background:var(--face)}
+.disc{display:block;width:100%;height:clamp(80px,15vw,220px);background:var(--crown);margin-bottom:-1px}
+.fade{height:clamp(120px,22vh,220px);background:linear-gradient(var(--face),var(--gold))}
+.crisis{background:#120b06;color:#fff}.crisis .lead{font-size:clamp(19px,2.2vw,24px);line-height:1.7}
+.num{font-size:clamp(84px,17vw,210px);line-height:1;color:#ffb45c;margin:0;max-width:none}.num small{font-size:.28em;color:#fff;margin-left:.2em}
+.belly{background:radial-gradient(ellipse 15px 10px at 30px 34px,var(--spot) 96%,#0000) 0 0/150px 120px,radial-gradient(ellipse 11px 15px at 104px 88px,var(--spot) 96%,#0000) 0 0/150px 120px,var(--fur)}
+.stripe{display:block;width:100%;height:clamp(90px,15vw,210px);background:var(--fur);margin-bottom:-1px}
+.num{font-size:clamp(58px,13vw,170px);white-space:nowrap}.front>img.eyes{object-position:50% 62%}.cap{font-size:15px;opacity:.85}
+.do{background:var(--belly);border-radius:10px;padding:clamp(24px,4vw,48px)}.do ul{margin:0;padding-left:1.2em}.do li{margin:.7em 0}
+.vid{aspect-ratio:16/9;width:100%;border:0;background:#000;display:block;border-radius:6px}
+.sub{margin-top:36px;align-items:start}
+.pic{position:relative}.pic img{border-radius:6px}
+.pic b{position:absolute;width:32px;height:32px;margin:-16px;border-radius:50%;background:#fff;color:#1b1d1a;display:grid;place-items:center;font-size:16px;box-shadow:0 0 0 3px #f0552b}
+ol{padding:0;margin:0;list-style:none;counter-reset:n}
+ol li{counter-increment:n;padding:12px 0 12px 48px;position:relative}
+ol li::before{content:counter(n);position:absolute;left:0;top:13px;width:32px;height:32px;border-radius:50%;background:#8a4b12;color:#fff;display:grid;place-items:center;font-weight:700}
+ol strong{display:block;font-size:19px}
+.plate{background:#fff;padding:16px;border-radius:6px;max-width:440px}
+.front{position:relative}.front>img{height:min(92vh,62vw);min-height:420px;object-fit:cover;object-position:50% 35%}
+dl{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin:30px 0 0}
+dt{color:var(--soft);font-size:15px}dd{margin:0;font-size:28px;line-height:1.3}dd+dd{font-size:15px;line-height:1.6;margin-top:6px}
+footer{font-size:14px;color:var(--soft)}footer li{margin:4px 0}footer ul{padding-left:1.2em}footer .in{padding-top:20px}
+@media(max-width:800px){.two{grid-template-columns:1fr;gap:28px}dl{grid-template-columns:1fr 1fr}.in{padding:56px 20px}.hero::after{background:linear-gradient(#0000 45%,#000d 85%)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.deck{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:4px 24px 18px;scroll-padding:0 24px;scrollbar-width:none}.deck::-webkit-scrollbar{display:none}
+.deck article{flex:0 0 min(400px,84%);scroll-snap-align:start;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.deck img{display:block;width:100%;height:auto;aspect-ratio:1}.deck div{padding:22px 24px 28px}.deck h3{font-size:28px}.deck p{margin:.5em 0 0;line-height:1.75}
+@media(max-width:800px){.deck{margin:0 -20px;padding-left:20px;padding-right:20px;scroll-padding:0 20px}}
+.stage{position:relative;container-type:inline-size}.deck{cursor:grab;user-select:none;-webkit-user-select:none}.deck.drag{cursor:grabbing;scroll-snap-type:none}
+.nav{position:absolute;top:calc(4px + min(400px,84cqw)*.5);translate:0 -50%;width:56px;height:56px;min-height:0;padding:0;display:grid;place-items:center;background:#fff;color:#26170a;border:0;box-shadow:0 3px 14px #000a;transition:opacity .2s}.nav svg{width:28px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#prev{left:-22px}#next{right:-22px}.nav:disabled{opacity:0;pointer-events:none}#pos{margin:0 0 56px;opacity:.8}
+@media(max-width:1280px){.nav{width:48px;height:48px}#prev{left:-12px}#next{right:-12px}}
+.shot{position:relative;display:block;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000}.shot img{width:100%;height:100%;object-fit:cover}.shot span{position:absolute;left:50%;top:50%;translate:-50% -50%;background:#fff;color:#26170a;border-radius:99px;padding:8px 20px;font-weight:700;white-space:nowrap;box-shadow:0 2px 12px #0009}.shot span::before{content:"";display:inline-block;border:7px solid #0000;border-left:12px solid #e0341b;border-right:0;margin-right:10px;vertical-align:-1px}
+.crop{position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:6px;background:#000}.pic .crop img{position:absolute;width:149%;max-width:none;left:-24.5%;top:-9.8%;border-radius:0}
+.hero .ghost{background:#0006;border-color:#fff;color:#fff}
+@media(max-width:800px){.hero img{left:calc(50cqw - .47*var(--w))}}
+</style>
+</head>
+<body>
+<a id="home" href="../" target="_self">所有物種</a>
+<button id="theme" type="button">深色</button>
+
+<header class="hero">
+<img src="https://inaturalist-open-data.s3.amazonaws.com/photos/700665528/original.jpg" alt="石虎端坐在林下，正面看著鏡頭">
+<div><h1>石虎</h1><p>臺灣僅存的原生野生貓科動物。<br>和家貓差不多大，住在淺山裡。</p><button type="button" id="go">聽牠的聲音</button> <button type="button" id="go2" class="ghost">看牠的危機</button></div>
+</header>
+
+<main>
+<section class="crown" id="sound"><div class="in">
+<h2>野外的叫聲</h2>
+<p>石虎平常獨來獨往，很少出聲，野外能錄到叫聲並不容易。</p>
+<div class="two sub">
+<div><iframe class="vid" src="https://www.youtube.com/embed/EvkyLAJP6Tg?rel=0" title="石虎野外叫聲" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3 style="margin-top:14px">邊走邊叫的石虎</h3><p>自動相機錄到的叫聲，還有抬尾做記號的樣子。臉書「石虎保育大使阿虎加油」提供。影片：自由時報電子報。<a href="https://www.youtube.com/watch?v=EvkyLAJP6Tg">在 YouTube 觀看</a></p></div>
+<div><iframe class="vid" loading="lazy" src="https://www.youtube.com/embed/HfIo5UPTJZQ?rel=0" title="認識石虎集寶" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3 style="margin-top:14px">兩分鐘認識「集寶」</h3><p>動物園裡為石虎代言的「集寶」。影片：臺北市立動物園。<a href="https://www.youtube.com/watch?v=HfIo5UPTJZQ">在 YouTube 觀看</a></p></div>
+</div></div></section>
+<svg class="stripe" viewBox="0 0 100 20" preserveAspectRatio="none" aria-hidden="true"><g fill="var(--crown)"><path d="M0 0H100V3H0Z"/><path d="M14 0H25C24 8 22 14 18 20C16 13 14 7 14 0ZM35 0H43C43.500 8 43.500 14 42 20C38 14 36 7 35 0ZM57 0H65C64 7 62 14 58 20C56.500 14 56.500 8 57 0ZM75 0H86C86 7 84 13 82 20C78 14 76 8 75 0Z"/></g><g fill="#fff8ea"><path d="M27 3C29 8 31 14 36 20H30C27.500 14 26.500 8 27 2ZM73 3C71 8 69 14 64 20H70C72.500 14 73.500 8 73 2Z"/></g></svg>
+
+<section class="face"><div class="in two">
+<div class="pic"><img loading="lazy" src="https://inaturalist-open-data.s3.amazonaws.com/photos/343199916/original.jpg" alt="石虎臉部特寫，額頭有兩條白線，身上有深色斑點">
+<b style="left:56%;top:25%">1</b><b style="left:17%;top:17%">2</b><b style="left:27%;top:87%">3</b></div>
+<div><h2>牠不是家貓</h2>
+<ol><li><strong>額頭上兩條白線</strong>從眼睛內側一路往上，夾著深色條紋。這是最好認的特徵。</li>
+<li><strong>圓耳朵，背面有白斑</strong>耳朵背面是黑底配一塊白斑，從後面看特別明顯。</li>
+<li><strong>滿身錢幣般的斑點</strong>黃褐色的毛上布滿深色斑塊，所以也叫「錢貓」。</li></ol>
+<p>尾巴也比家貓粗，帶著一圈圈深色的半環紋。身體長約 55 到 68 公分，體重約 2.5 到 5 公斤。</p>
+<img loading="lazy" style="border-radius:6px;margin-top:22px;aspect-ratio:16/9;object-fit:cover;object-position:70% 70%" src="https://inaturalist-open-data.s3.amazonaws.com/photos/70066708/original.jpg" alt="打盹的石虎，耳背露出黑底白斑"><p class="cap">打盹時耳朵轉向後方，露出耳背的白斑。</p></div>
+</div></section>
+<div class="fade"></div>
+
+<section style="background:var(--gold)"><div class="in">
+<div class="two"><div><h2>住在我們旁邊的淺山</h2>
+<p>石虎愛在樹林、草地和農田交錯的地方活動，多半在夜裡和清晨、黃昏出門。每隻都有自己的地盤。</p>
+<p>牠最常吃老鼠，也抓鳥和昆蟲。對農田來說，是免費的捕鼠高手。</p></div>
+<div><img loading="lazy" style="border-radius:6px" src="https://inaturalist-open-data.s3.amazonaws.com/photos/167280844/original.jpg" alt="自動相機拍到的野生石虎站在林間小路上"><p class="cap">自動相機拍到的野生石虎，2017 年 1 月。</p></div></div>
+<div class="two" style="margin-top:72px"><div><img loading="lazy" style="border-radius:6px" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Prionailurus_bengalensis_in_Taiwan_03.jpg/1920px-Prionailurus_bengalensis_in_Taiwan_03.jpg" alt="由人員照護的石虎幼獸"><p class="cap">由人員戴手套照護的小石虎。野外遇到落單的小石虎，請不要抱走。</p></div>
+<div><h2>小石虎</h2>
+<dl style="grid-template-columns:1fr 1fr"><div><dt>懷孕</dt><dd>60 至 70 天</dd><dd>大約兩個月</dd></div><div><dt>一胎</dt><dd>2 至 4 隻</dd><dd>通常是 2 到 3 隻</dd></div><div><dt>睜開眼睛</dt><dd>約 2 週大</dd><dd>剛出生時還看不見</dd></div><div><dt>出生高峰</dt><dd>2 至 6 月</dd><dd>由野外紀錄推測</dd></div></dl></div></div>
+</div></section>
+
+<section class="crisis front" id="crisis">
+<img class="eyes" loading="lazy" src="https://inaturalist-open-data.s3.amazonaws.com/photos/70066959/original.jpg" alt="石虎躲在木頭後面，只露出眼睛和耳朵">
+<div class="in"><h2>牠正面臨的危機</h2>
+<p class="num">468–669<small>隻</small></p>
+<p class="lead">這是全臺灣石虎的估計數量。石虎是第一級保育類，屬於瀕臨絕種野生動物，主要只剩苗栗、臺中和南投的淺山還有穩定族群。</p>
+<p class="lead" style="margin-bottom:48px">研究模擬的結果是：如果路殺、犬隻攻擊和雞舍衝突都沒有改善，100 年後石虎在臺灣消失的機率約有 98%。</p>
+<div class="stage"><div class="deck" id="deck" tabindex="0" role="group" aria-label="五張危機圖卡，可左右滑動">
+<article style="background:#5f6f2c;color:#fff"><img src="img/threat-habitat.jpg" width="900" height="900" draggable="false" alt="石虎望著被道路與房屋隔開的另一座山"><div><h3>家被切成一塊塊</h3><p>石虎大多住在海拔 1,000 公尺以下的淺山，和我們的村子、農田擠在一起。道路和開發把山林切碎，苗栗、臺中、南投的石虎愈來愈難往來。</p></div></article>
+<article style="background:#16264d;color:#fff"><img src="img/threat-road.jpg" width="900" height="900" draggable="false" alt="夜裡的山路上，石虎被車燈照住"><div><h3>過不了的馬路</h3><p>2011 到 2022 年，記錄到 172 起石虎路殺，六成在苗栗。通報數字還在增加，2025 年一年就有 49 起。</p></div></article>
+<article style="background:#a63c1c;color:#fff"><img src="img/threat-dogs.jpg" width="900" height="900" draggable="false" alt="三隻遊蕩犬的黑影逼近草叢裡的石虎"><div><h3>遊蕩犬的攻擊</h3><p>2019 年到 2026 年 4 月，研究團隊追蹤 55 隻石虎，其中 33 隻死亡。死因最多的就是遊蕩犬：確認和疑似被犬隻攻擊的有 14 隻。</p></div></article>
+<article style="background:#17454a;color:#fff"><img src="img/threat-coop.jpg" width="900" height="900" draggable="false" alt="石虎在夜裡探頭看著雞舍裡的母雞"><div><h3>闖進雞舍之後</h3><p>石虎肚子餓時，會溜進雞舍抓雞。農民有損失，石虎也可能因此被捕捉或殺害。保育行動計畫以每年約 10 隻來估算這樣的死亡。</p></div></article>
+<article style="background:#e0b145;color:#2a1a05"><img src="img/threat-trap.jpg" width="900" height="900" draggable="false" alt="石虎坐在林間小路上，看著前方張開的獸鋏"><div><h3>獸鋏與毒藥</h3><p>救傷的石虎裡，約六成三是被獸鋏夾傷。研究人員也在石虎體內驗出農藥和殺鼠劑，牠可能是吃了毒餌，或吃了中毒的老鼠。</p></div></article>
+</div>
+<button type="button" class="nav" id="prev" aria-label="上一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button type="button" class="nav" id="next" aria-label="下一張"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+<p id="pos" aria-live="polite">第 1 張，共 5 張</p>
+
+<iframe class="vid" loading="lazy" src="https://www.youtube.com/embed/QYvPcK1XYtI?rel=0" title="島嶼十二獸系列：石虎" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3 style="margin-top:14px">想了解更多：島嶼十二獸之石虎</h3><p>片長 10 分鐘。影片：公共電視《我們的島》。<a href="https://www.youtube.com/watch?v=QYvPcK1XYtI">在 YouTube 觀看</a></p>
+<div class="two sub">
+<div><iframe class="vid" loading="lazy" src="https://www.youtube.com/embed/g_gGPsgquok?rel=0" title="石虎路殺頻傳" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3 style="margin-top:14px">石虎路殺頻傳</h3><p>道路把棲地切開，石虎每次過馬路都是冒險。片長 5 分鐘。影片：大愛新聞 DaAi News Storage。<a href="https://www.youtube.com/watch?v=g_gGPsgquok">在 YouTube 觀看</a></p></div>
+<div><iframe class="vid" loading="lazy" src="https://www.youtube.com/embed/uYM8S72dT6s?rel=0" title="犬殺石虎的六大迷思" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3 style="margin-top:14px">犬殺石虎的六大迷思</h3><p>遊蕩犬為什麼會威脅石虎？逐一拆解常見的誤會。片長 5 分鐘。影片：窩窩 wuowuo。<a href="https://www.youtube.com/watch?v=uYM8S72dT6s">在 YouTube 觀看</a></p></div>
+<div><iframe class="vid" loading="lazy" src="https://www.youtube.com/embed/eHWNR-rstjc?rel=0" title="遊蕩犬貓與野生動物" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3 style="margin-top:14px">遊蕩犬貓與野生動物</h3><p>遊蕩犬貓對淺山動物造成哪些衝擊。片長 27 分鐘。影片：公共電視《我們的島》。<a href="https://www.youtube.com/watch?v=eHWNR-rstjc">在 YouTube 觀看</a></p></div>
+<div><iframe class="vid" loading="lazy" src="https://www.youtube.com/embed/M0SitWBNmYo?rel=0" title="南投居民怎麼保護石虎" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<h3 style="margin-top:14px">南投居民怎麼保護石虎</h3><p>農民和社區巡守隊加入保育，也能領到獎勵金。片長 17 分鐘。影片：公共電視《我們的島》。<a href="https://www.youtube.com/watch?v=M0SitWBNmYo">在 YouTube 觀看</a></p></div>
+</div>
+</div></section>
+
+<section class="belly"><div class="in"><div class="do two">
+<div><h2>好消息，有人在幫牠</h2>
+<p>2025 年 10 月，有人在苗栗三義發現受傷的公石虎，主動送醫。牠康復野放後，又被社區巡守隊的自動相機拍到，健康地走在山林裡。</p>
+<p>採友善耕作的農民、組隊巡守的社區，都能領到獎勵金。苗栗從 2019 年至今，已發出超過 3,782 萬元。</p></div>
+<div><h2>我們可以做的事</h2>
+<ul><li>夜裡開車經過淺山，放慢速度。</li>
+<li>不棄養狗，也不放任狗在野外活動。</li>
+<li>把雞舍的縫隙補好；石虎闖進來時先通報，不要自行處理。</li>
+<li>選購友善石虎的農產品。</li>
+<li>看見受傷或死亡的石虎，記下地點，打 1999 通報當地縣市政府。</li></ul></div>
+</div></div></section>
+</main>
+
+<footer style="background:var(--belly)"><div class="in"><h3>照片與資料來源</h3>
+<p>石虎是臺灣的原生種，但不是特有種，在中國等亞洲其他地區也有分布。照片都在臺灣拍攝，部分為圈養或照護中的個體，依版面裁切顯示：</p>
+<ul><li>首頁：alan-heller，<a href="https://www.inaturalist.org/observations/382850595">iNaturalist</a>，<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant">CC BY-NC 4.0</a></li>
+<li>臉部標示：posen，<a href="https://www.inaturalist.org/observations/195131211">iNaturalist</a>，<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant">CC BY-NC 4.0</a></li>
+<li>打盹與危機段落：Frank Model，<a href="https://www.inaturalist.org/observations/44193852">iNaturalist</a>、<a href="https://www.inaturalist.org/observations/44193855">iNaturalist</a>，<a href="https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hant">CC BY-NC 4.0</a></li>
+<li>自動相機：Weiting Liu，<a href="https://www.inaturalist.org/observations/100243912">iNaturalist</a>，<a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hant">CC BY 4.0</a></li>
+<li>小石虎：ourskyuamlea，<a href="https://commons.wikimedia.org/wiki/File:Prionailurus_bengalensis_in_Taiwan_03.jpg">維基共享資源</a>，<a href="https://creativecommons.org/publicdomain/zero/1.0/deed.zh-hant">CC0</a></li></ul>
+<p>危機圖卡的插圖由 AI（FLUX.2 klein）生成，為示意畫面。</p>
+<p>族群、形態、繁殖與威脅資料主要依據<a href="https://www.twlcat.org/wp-content/uploads/2025/07/2023%E5%B9%B4%E7%9F%B3%E8%99%8E%E4%BF%9D%E8%82%B2%E8%A1%8C%E5%8B%95%E8%A8%88%E7%95%AB.pdf">2023 年石虎保育行動計畫</a>。其他參考：<a href="https://udn.com/news/story/7470/9552200">聯合報：追蹤 55 隻石虎</a>、<a href="https://www.twlcat.org/2026/02/5649/">台灣石虎保育協會：遊蕩犬貓威脅</a>、<a href="https://news.ltn.com.tw/news/life/breakingnews/5670837">自由時報：苗栗生態給付</a>、<a href="https://www.moa.gov.tw/ws.php?id=2508352">農業部：石虎小檔案</a>、<a href="https://www.forest.gov.tw/file/203360">林業及自然保育署：石虎保育基因體研究</a>。</p></div></footer>
+
+<script>
+{const r=document.documentElement,t=document.getElementById('theme');
+const set=m=>{r.dataset.theme=m;t.textContent=m==='dark'?'淺色':'深色';t.setAttribute('aria-label','切換為'+t.textContent+'主題')};
+let m;try{m=localStorage.getItem('theme')}catch(e){}
+set(m||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
+t.onclick=()=>{const n=r.dataset.theme==='dark'?'light':'dark';set(n);try{localStorage.setItem('theme',n)}catch(e){}};
+document.getElementById('go2').onclick=()=>document.getElementById('crisis').scrollIntoView({behavior:'smooth'});
+document.getElementById('go').onclick=()=>document.getElementById('sound').scrollIntoView({behavior:'smooth'});
+}
+{const d=document.getElementById('deck'),c=[...d.children],p=document.getElementById('prev'),n=document.getElementById('next'),o=document.getElementById('pos');
+const end=()=>d.scrollLeft+d.clientWidth>=d.scrollWidth-4;
+const at=()=>c.reduce((b,x,i)=>Math.abs(x.offsetLeft-c[0].offsetLeft-d.scrollLeft)<Math.abs(c[b].offsetLeft-c[0].offsetLeft-d.scrollLeft)?i:b,0);
+const upd=()=>{const l=d.scrollLeft+c[0].offsetLeft,f=c.map((x,i)=>x.offsetLeft>=l-30&&x.offsetLeft+x.offsetWidth<=l+d.clientWidth-10?i+1:0).filter(Boolean),a=f[0]||at()+1,z=f[f.length-1]||a,e=end();p.disabled=d.scrollLeft<4;n.disabled=e;o.textContent='第 '+(a===z?a:a+' 至 '+z)+' 張，共 '+c.length+' 張'};
+const go=k=>{const i=Math.max(0,Math.min(c.length-1,at()+k));d.scrollTo({left:c[i].offsetLeft-c[0].offsetLeft,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+p.onclick=()=>go(-1);n.onclick=()=>go(1);
+d.onkeydown=e=>{if(e.key==='ArrowRight'){e.preventDefault();go(1)}if(e.key==='ArrowLeft'){e.preventDefault();go(-1)}};
+d.addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
+let s=null;
+d.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button===0)s={x:e.clientX,l:d.scrollLeft,i:at(),m:0}});
+d.addEventListener('pointermove',e=>{if(!s)return;const x=e.clientX-s.x;if(!s.m&&Math.abs(x)<5)return;if(!s.m){s.m=1;d.setPointerCapture(e.pointerId);d.classList.add('drag')}d.scrollLeft=s.l-x});
+const up=e=>{if(!s)return;const g=s;s=null;if(!g.m)return;const x=e.clientX-g.x;const pos=k=>Math.min(c[k].offsetLeft-c[0].offsetLeft,d.scrollWidth-d.clientWidth);let i=at();if(Math.abs(pos(i)-g.l)<4&&Math.abs(x)>50)i=Math.max(0,Math.min(c.length-1,i+(x<0?1:-1)));
+d.scrollTo({left:c[i].offsetLeft-c[0].offsetLeft,behavior:'smooth'});setTimeout(()=>{if(!s)d.classList.remove('drag')},500)};
+d.addEventListener('pointerup',up);d.addEventListener('pointercancel',up);d.addEventListener('dragstart',e=>e.preventDefault())}
+</script>
+</body></html>
